@@ -1,0 +1,109 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# Testing / Cache
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+*.env.local
+
+# =========================
+# ML Models / Weights
+# =========================
+saved_models/
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.h5
+
+# =========================
+# Dataset
+# =========================
+dataset/
+data/
+ml/dataset/
+ml/datasets/
+
+# =========================
+# Outputs / Uploads
+# =========================
+outputs/
+uploads/
+tmp/
+reports/
+*.tmp
+
+# =========================
+# Frontend
+# =========================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# =========================
+# Docker
+# =========================
+.docker/
+docker-compose.override.yml
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite3
+alembic/versions/
+
+# =========================
+# Generated Reports
+# =========================
+bias_report.json
+benchmark_report.json
+
+*_training_summary.json
+
+# =========================
+# OS Files
+# =========================
+Thumbs.db
